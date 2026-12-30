@@ -3,7 +3,12 @@
 from pathlib import Path
 
 from rag_gate.cli import load_benchmark, main
-from rag_gate.evaluator import EvalCase, QualityGateConfig, compute_faithfulness, evaluate_rag
+from rag_gate.evaluator import (
+    EvalCase,
+    QualityGateConfig,
+    compute_faithfulness,
+    evaluate_rag,
+)
 from rag_gate.retrieval import Document, HybridRetriever
 
 DATASET_PATH = Path(__file__).resolve().parent.parent / "data" / "golden_dataset.json"
