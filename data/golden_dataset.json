@@ -1,0 +1,47 @@
+{
+  "documents": [
+    {
+      "doc_id": "doc-vpc-01",
+      "title": "Zero-Trust VPC Architecture",
+      "content": "Enterprise RAG services run inside isolated Google Cloud VPC networks with Private Google Access and zero public data egress."
+    },
+    {
+      "doc_id": "doc-rrf-02",
+      "title": "Hybrid Search Reciprocal Rank Fusion",
+      "content": "Combining BM25 sparse retrieval with dense vector cosine similarity via Reciprocal Rank Fusion improves MRR@5 and reduces hallucinations."
+    },
+    {
+      "doc_id": "doc-lora-03",
+      "title": "LoRA 4-Bit Quantization Guide",
+      "content": "Fine-tuning Llama 3.2 3B with LoRA and 4-bit quantization via Unsloth reduces memory footprint by 65 percent for air-gapped Ollama inference."
+    },
+    {
+      "doc_id": "doc-nist-04",
+      "title": "NIST AI RMF Governance",
+      "content": "Continuous LLM evaluation pipelines track faithfulness, recall, abstention accuracy, and latency SLAs aligned with NIST AI RMF and ISO 42001."
+    }
+  ],
+  "cases": [
+    {
+      "query": "How does zero-trust VPC prevent public data egress?",
+      "expected_doc_ids": ["doc-vpc-01"],
+      "answer": "Enterprise RAG services run inside isolated Google Cloud VPC networks with Private Google Access and zero public data egress."
+    },
+    {
+      "query": "Why combine BM25 and vector search with RRF?",
+      "expected_doc_ids": ["doc-rrf-02"],
+      "answer": "Combining BM25 sparse retrieval with dense vector cosine similarity via Reciprocal Rank Fusion improves MRR@5 and reduces hallucinations."
+    },
+    {
+      "query": "How much memory does 4-bit LoRA quantization save on Llama 3.2?",
+      "expected_doc_ids": ["doc-lora-03"],
+      "answer": "Fine-tuning Llama 3.2 3B with LoRA and 4-bit quantization reduces memory footprint by 65 percent for air-gapped Ollama inference."
+    },
+    {
+      "query": "What is the recipe for chocolate lava cake?",
+      "expected_doc_ids": [],
+      "answer": "Insufficient context to answer this question.",
+      "unanswerable": true
+    }
+  ]
+}
